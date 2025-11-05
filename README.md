@@ -1,4 +1,4 @@
-# Github Actions katas
+# Github Actions katas!
 
 ## Introduction
 
